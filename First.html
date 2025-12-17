@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --text: #334155;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            background-color: var(--light);
+            color: var(--text);
+        }
+
+        /* Sidebar/Nav */
+        nav {
+            background: var(--dark);
+            color: white;
+            padding: 2rem;
+            width: 250px;
+            height: 100vh;
+            position: fixed;
+        }
+
+        nav h1 { font-size: 1.5rem; margin-bottom: 2rem; color: var(--primary); }
+        nav a { display: block; color: #cbd5e1; text-decoration: none; margin-bottom: 1rem; transition: 0.3s; }
+        nav a:hover { color: white; }
+
+        /* Main Content */
+        main {
+            margin-left: 290px;
+            padding: 40px;
+            max-width: 900px;
+        }
+
+        section { margin-bottom: 60px; }
+        h2 { border-left: 4px solid var(--primary); padding-left: 15px; color: var(--dark); }
+
+        /* Tech List Tags */
+        .tech-stack { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; }
+        .tech-stack li { background: #e2e8f0; padding: 5px 15px; border-radius: 20px; font-size: 0.9rem; }
+
+        /* Grid for Projects/Certifications */
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        .card h3 { margin-top: 0; color: var(--primary); }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            nav { width: 100%; height: auto; position: relative; }
+            main { margin-left: 0; padding: 20px; }
+            .grid { grid-template-columns: 1fr; }
+        }
+        img{
+            height: 0cm;
+            width: 0cm;
+
+        }
+        img {
+  width: 180px;        /* adjust size */
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+    </style>
+</head>
+<body>
+
+    <nav>
+        <img src="WhatsApp Image 2025-12-17 at 3.48.18 PM.jpeg" alt="">
+        <h1>Md Mustakim </h1>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#technical">Technical Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certs">Certifications</a>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>Objective</h2>
+            <p>Constantly seeking to engage my knowledge to learn something useful and keep challenging myself to be a better
+performer in accordance to the company’s requirements.
+</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="card">
+                <h3>B.Tech in Computer Science and Engineering </h3>
+                <p><strong>Ramgarh Engineering College</strong> | 2020 - 2024 </p>
+                <p>CGPA: 8.22/10</p>
+            </div>
+            <br>
+           
+            <div class="card">
+                <h3>Intermediate (12th) </h3>
+                <p><strong>Inter Science College Hazaribagh, Jharkhand</strong> | 2017 - 2019</p>
+                <p>Percentage: 72.8%</p>
+            </div>
+            
+            <br>
+           
+            <div class="card">
+                <h3>Matriculation/ Major</h3>
+                <p><strong>P R A High School Parasabani Birni, Jharkhand</strong> | 2016 - 2017</p>
+                <p>Percentage: 84% </p>
+            </div>
+            
+        </section>
+
+        <section id="technical">
+            <h2>Technical Skills</h2>
+            <ul class="tech-stack">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JAVASCRIPT</li>
+                <li>REACTJS</li>
+                <li>SQL</li>
+                <li>JAVA</li>
+                <li>SPRING</li>
+                 <li>SPRING BOOT</li>
+                  <li>JDBC</li>
+                   <li>SDLC</li>
+                    <li>EXCEL</li>
+                  <li>gIT/GITHUB</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>QuickShow – Ticket Booking App </h3>
+                    <p> QuickShow is a dynamic Ticket Booking Application built using React.js.
+∗ It is aimed at providing users with a fast and intuitive way to book tickets for movies, shows, and events online.
+∗ The app focuses on a seamless user experience.
+∗ It allows users to browse events with detailed information.
+∗ Users can select showtimes based on their preferences.
+∗ Users can easily pick seats and view availability in real time.</p>
+                    <strong>Tools:</strong> React, Node.js
+                </div>
+                <div class="card">
+                    <h3>Hospital Management System </h3>
+                    <p>Hospital Management System is a software application designed to streamline hospital operations and patient
+management.
+∗ It enables efficient handling of patient records, doctor scheduling, and appointment tracking
+∗ Developed using Java, MySQL, and JDBC, it enhances hospital workflow automation and reduces administrative
+workload.
+∗ The system ensures secure data storage and quick access to medical information for improved healthcare delivery.</p>
+                    <strong>Tools:</strong> Java, JDBC, MySQL DB.
+                </div>
+            </div>
+        </section>
+
+        <section id="certs">
+            <h2>Certifications</h2>
+            <div class="card">
+                <p><strong>HTML and CSS - Certification Course for Beginners</strong>  Udemy (October 2022)</p>
+                <p><strong>Microsoft Excel with A.I Masterclass</strong> Skill Course (2025)</p>
+            </div>
+        </section>
+
+        <section id="certs">
+            <h2>Contacts</h2>
+            <div class="card">
+                <p>Mob: 835767152</p>
+                <p>Email: mohammadmustakim2207@gmail.com</p>
+                
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
